@@ -29,7 +29,7 @@ Fetch these first, then search wider. Status: **ok** = loaded in round 2 (Octobe
 | Player | Entry point | Status |
 | --- | --- | --- |
 | MetaMask news | https://metamask.io/news | ok (most listing items undated; fetch the post to date it) |
-| MetaMask Money Account help | https://support.metamask.io/trade/money-account/ | ok |
+| MetaMask Money Account help | https://support.metamask.io/trade/money-account/ | ok (moved: redirects to support.metamask.com/trade/money-account, 2026-11-23; did not load that run) |
 | MetaMask Agent Wallet | https://metamask.io/news/introducing-metamask-agent-wallet | ok |
 | MetaMask Transaction Shield | https://support.metamask.io/manage-crypto/transactions/transaction-shield/ | ok |
 | Veda blog (Money Account and Kraken vaults) | https://www.veda.tech/blog | ok (listing shows no post URLs) |
