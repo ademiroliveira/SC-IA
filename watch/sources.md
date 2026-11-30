@@ -29,7 +29,8 @@ Fetch these first, then search wider. Status: **ok** = loaded in round 2 (Octobe
 | Player | Entry point | Status |
 | --- | --- | --- |
 | MetaMask news | https://metamask.io/news | ok (most listing items undated; fetch the post to date it) |
-| MetaMask Money Account help | https://support.metamask.io/trade/money-account/ | ok (moved: redirects to support.metamask.com/trade/money-account, 2026-11-23; did not load that run) |
+| MetaMask Money Account help | https://support.metamask.com/trade/money-account | ok, undated (moved from support.metamask.io, 2026-11-23; loads at the new address, 2026-11-30) |
+| MetaMask Money page | https://metamask.com/money | ok, undated (metamask.io/money redirects here, 2026-11-30) |
 | MetaMask Agent Wallet | https://metamask.io/news/introducing-metamask-agent-wallet | ok |
 | MetaMask Transaction Shield | https://support.metamask.io/manage-crypto/transactions/transaction-shield/ | ok |
 | Veda blog (Money Account and Kraken vaults) | https://www.veda.tech/blog | ok (listing shows no post URLs) |
@@ -72,7 +73,7 @@ Fetch these first, then search wider. Status: **ok** = loaded in round 2 (Octobe
 | OCC in the Federal Register (use for the OCC) | https://www.federalregister.gov/agencies/comptroller-of-the-currency · API: https://www.federalregister.gov/api/v1/documents.json?conditions[agencies][]=comptroller-of-the-currency&order=newest&per_page=20 | ok (both loaded 2026-10-21, dated newest first) |
 | SEC newsroom | https://www.sec.gov/newsroom | ok |
 | OCC news releases | https://www.occ.gov/news-issuances/news-releases/ | blocked (404 on 2026-10-21; newsroom index has navigation only; index-news-releases.html also failed). Individual release pages such as nr-occ-2026-92.html load (2026-10-26) |
-| Federal Reserve press releases | https://www.federalreserve.gov/newsevents/pressreleases.htm | untested |
+| Federal Reserve press releases | https://www.federalreserve.gov/newsevents/pressreleases.htm · feed: https://www.federalreserve.gov/feeds/press_all.xml | HTML index renders no listing; RSS feed ok with dates (2026-11-30) |
 | Fed GENIUS Act proposal (R-1899) | https://govinfo.gov/content/pkg/FR-2026-09-29/html/2026-19860.htm | ok (long page; read with offset) |
 
 ## Voice of the user (`voice-of-user`, monthly)
